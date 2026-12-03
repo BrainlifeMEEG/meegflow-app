@@ -1,4 +1,4 @@
 {
-    "raw": "/network/iss/cenir/analyse/meeg/BRAINLIFE/datasets/raw2.fif",
+    "raw": "/path/to/sub-01_task-example_raw.fif",
     "yaml":"pipeline:\n  - name: concatenate_recordings # leave this line here\n# insert additional steps below\n# insert additional steps above\n  - name: save_clean_instance # this creates the expected output in brainlife\n    instance: raw"
 }
